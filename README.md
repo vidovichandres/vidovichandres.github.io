@@ -1,4 +1,4 @@
-# Andres Vidovich — Resume
+# Resume Website
 
 Responsive website built with React and Vite, displaying my skills, education, and more.
 
