@@ -101,6 +101,24 @@ function GitHubIcon() {
   );
 }
 
+function ReactIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      className="react-icon"
+      viewBox="0 0 24 24"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <circle cx="12" cy="12" r="1.8" />
+      <g fill="none" stroke="currentColor" strokeWidth="1">
+        <ellipse cx="12" cy="12" rx="10" ry="3.8" />
+        <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)" />
+        <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)" />
+      </g>
+    </svg>
+  );
+}
+
 function SectionHeading({ index, title, note }) {
   return (
     <div className="section-heading">
@@ -163,11 +181,11 @@ function App() {
           <div className="intro-copy">
             <p>
               Hello, my name is Andres Vidovich!
-              I am currently a Computer Science major at the University of Florida and
+              I am currently a third-year Computer Science major at the University of Florida and
               a hard-working, motivated student who is always looking to learn new things.
               Right now, my interests include topics such as artificial intelligence and networking.
-              I am currently seeking to employ my skills at an internship and use my classroom-learned skills in a 
-              real-world setting.
+              I am currently seeking to employ my skills at an internship so that I collaborate with
+              others to create something with a lasting impact.
             </p>
           </div>
         </div>
@@ -292,7 +310,12 @@ function App() {
           <a href="https://github.com/vidovichandres" target="_blank" rel="noreferrer">
             <GitHubIcon /> GitHub <ArrowIcon />
           </a>
+          <span className="footer-badge">
+            <ReactIcon />
+            Built with React
+          </span>
           <span>© {new Date().getFullYear()} Andres Vidovich</span>
+          
         </div>
       </footer>
     </main>

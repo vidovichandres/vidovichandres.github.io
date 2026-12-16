@@ -733,6 +733,8 @@ a:hover .arrow {
   margin: 0 auto;
   padding: 0 4.5% 30px;
   display: flex;
+  align-items: center;
+  justify-content: center;
   gap: 50px;
 }
 
@@ -761,6 +763,23 @@ a:hover .arrow {
 
 .footer-bottom > span {
   color: #898989;
+}
+
+.footer-bottom .footer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border: 1px solid #393939;
+  border-radius: 999px;
+  color: #c1c1c1;
+}
+
+.react-icon {
+  width: 14px;
+  height: 14px;
+  color: #61dafb;
+  fill: currentColor;
 }
 
 .footer-bottom .arrow {
